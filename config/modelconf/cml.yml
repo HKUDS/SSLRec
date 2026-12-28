@@ -24,7 +24,8 @@ train:
   SSL_batch: 30
   reg: 1.0e-3
   beta: 0.005
-  patience: 100
+  # Leave patience unset to reproduce the paper's results using the final checkpoint, as with the other MB models.
+  # patience: 100
   trainer: cml_trainer
 
 test:
