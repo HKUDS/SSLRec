@@ -15,8 +15,9 @@ train:
   reproducible: true
   seed: 2023
   tensorboard: true
-  early_stop: true
-  patience: 4
+  # Leave patience unset to reproduce the paper's results using the final checkpoint, as with the other social models.
+  # early_stop: true
+  # patience: 4
   
 
 test:
